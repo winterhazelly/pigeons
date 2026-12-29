@@ -1,0 +1,1 @@
+This is my pigeon algorithm that runs in my 40C3 installation! main.py has the server code that runs on the nest module and main-food.py has one of the two copies of client code that run on the other two modules. Sorry it's messy I'll make it nicer later
